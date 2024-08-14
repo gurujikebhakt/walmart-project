@@ -1,0 +1,7 @@
+import csv
+
+with open('grain_sales.csv', 'r') as csvfile:
+    reader = csv.DictReader(csvfile)
+    grain_sales_data = list(reader)
+
+print(grain_sales_data)
