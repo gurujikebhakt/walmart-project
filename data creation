@@ -1,0 +1,8 @@
+grain_sales = [
+    {"grain_type": "wheat", "quantity": 1000, "price": 20},
+    {"grain_type": "corn", "quantity": 500, "price": 15},
+    {"grain_type": "rice", "quantity": 800, "price": 25}
+]
+
+total_revenue = sum(item["quantity"] * item["price"] for item in grain_sales)
+print(total_revenue)
